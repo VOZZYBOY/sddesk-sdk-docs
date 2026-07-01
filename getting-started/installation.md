@@ -17,6 +17,8 @@ icon: download
 pip install sddesk
 ```
 
+Страница пакета: https://pypi.org/project/sddesk/
+
 ### Extras
 
 {% tabs %}

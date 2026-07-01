@@ -23,6 +23,7 @@
 * [Локальный runtime (headless)](guides/local-runtime.md)
 * [AsyncAgent для серверов и ботов](guides/async-agents.md)
 * [Обработка ошибок](guides/error-handling.md)
+* [Агент с памятью и meet-viewer](guides/meet-viewer-memory-agent.md)
 
 ## Возможности
 

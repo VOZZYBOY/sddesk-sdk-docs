@@ -138,5 +138,6 @@ except CursorAgentError as e:
 | `examples/streaming_refactor.py` | WS streaming |
 | `examples/resume_existing_session.py` | `Agent.resume` |
 | `examples/goal_until_tests_pass.py` | `/goal` |
+| `examples/meet_viewer_memory_agent.py` | Память + MCP meet-viewer |
 
 <a href="../examples/examples-index.md" class="button secondary">Каталог примеров</a>
